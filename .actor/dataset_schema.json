@@ -1,0 +1,329 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "url",
+        "example": "https://acmesocks.com"
+      },
+      "finalUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "finalUrl",
+        "example": null
+      },
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "isShopify": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "isShopify",
+        "example": true
+      },
+      "storeName": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "storeName",
+        "example": "Acme Socks"
+      },
+      "description": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "description",
+        "example": "Funny socks."
+      },
+      "language": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "language",
+        "example": "en"
+      },
+      "currency": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "currency",
+        "example": "USD"
+      },
+      "myshopifyDomain": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "myshopifyDomain",
+        "example": "acme-socks.myshopify.com"
+      },
+      "emails": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "emails",
+        "example": [
+          "info@acmesocks.com"
+        ]
+      },
+      "primaryEmail": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "primaryEmail",
+        "example": "info@acmesocks.com"
+      },
+      "emailCount": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "emailCount",
+        "example": 1
+      },
+      "phones": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "phones",
+        "example": [
+          "+15550101234"
+        ]
+      },
+      "primaryPhone": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "primaryPhone",
+        "example": "+15550101234"
+      },
+      "contactPageUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "contactPageUrl",
+        "example": null
+      },
+      "ratingValue": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "ratingValue",
+        "example": null
+      },
+      "reviewCount": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "reviewCount",
+        "example": null
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "error",
+        "example": null
+      },
+      "instagram": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "instagram",
+        "example": "https://www.instagram.com/acmesocks/"
+      },
+      "facebook": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "facebook",
+        "example": null
+      },
+      "tiktok": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "tiktok",
+        "example": null
+      },
+      "twitter": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "twitter",
+        "example": null
+      },
+      "youtube": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "youtube",
+        "example": null
+      },
+      "pinterest": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "pinterest",
+        "example": null
+      },
+      "linkedin": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "linkedin",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "url",
+          "finalUrl",
+          "status",
+          "isShopify",
+          "storeName",
+          "description",
+          "language",
+          "currency",
+          "myshopifyDomain",
+          "emails",
+          "primaryEmail",
+          "emailCount",
+          "phones",
+          "primaryPhone",
+          "contactPageUrl",
+          "ratingValue",
+          "reviewCount",
+          "error",
+          "instagram",
+          "facebook",
+          "tiktok",
+          "twitter",
+          "youtube",
+          "pinterest",
+          "linkedin"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "url"
+          },
+          "finalUrl": {
+            "label": "finalUrl"
+          },
+          "status": {
+            "label": "status"
+          },
+          "isShopify": {
+            "label": "isShopify"
+          },
+          "storeName": {
+            "label": "storeName"
+          },
+          "description": {
+            "label": "description"
+          },
+          "language": {
+            "label": "language"
+          },
+          "currency": {
+            "label": "currency"
+          },
+          "myshopifyDomain": {
+            "label": "myshopifyDomain"
+          },
+          "emails": {
+            "label": "emails"
+          },
+          "primaryEmail": {
+            "label": "primaryEmail"
+          },
+          "emailCount": {
+            "label": "emailCount"
+          },
+          "phones": {
+            "label": "phones"
+          },
+          "primaryPhone": {
+            "label": "primaryPhone"
+          },
+          "contactPageUrl": {
+            "label": "contactPageUrl"
+          },
+          "ratingValue": {
+            "label": "ratingValue"
+          },
+          "reviewCount": {
+            "label": "reviewCount"
+          },
+          "error": {
+            "label": "error"
+          },
+          "instagram": {
+            "label": "instagram"
+          },
+          "facebook": {
+            "label": "facebook"
+          },
+          "tiktok": {
+            "label": "tiktok"
+          },
+          "twitter": {
+            "label": "twitter"
+          },
+          "youtube": {
+            "label": "youtube"
+          },
+          "pinterest": {
+            "label": "pinterest"
+          },
+          "linkedin": {
+            "label": "linkedin"
+          }
+        }
+      }
+    }
+  }
+}

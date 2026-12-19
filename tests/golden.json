@@ -1,0 +1,18 @@
+[
+ {"input": {"html": "<html lang='en'><head><title>Acme Socks</title><meta property='og:site_name' content='Acme Socks'><meta name='description' content='Funny socks.'><script>var Shopify = Shopify || {}; Shopify.shop = 'acme-socks.myshopify.com'; Shopify.currency = {\"active\":\"USD\",\"rate\":\"1.0\"};</script><link href='https://cdn.shopify.com/s/x.css' rel='stylesheet'></head><body><a href='mailto:info@acmesocks.com'>Email</a><a href='tel:+1-555-010-1234'>Call</a><a href='https://www.instagram.com/acmesocks/'>IG</a></body></html>", "pageUrl": "https://acmesocks.com"},
+  "expected": {"rows": 1, "equals": [{"status": "ok", "isShopify": true, "storeName": "Acme Socks", "myshopifyDomain": "acme-socks.myshopify.com", "currency": "USD", "language": "en", "primaryEmail": "info@acmesocks.com", "primaryPhone": "+15550101234"}], "contains": [{"instagram": "instagram.com/acmesocks"}]}},
+ {"input": {"html": "<html><head><link href='https://cdn.shopify.com/a.css'></head><body><a href='mailto:john.smith@acmesocks.com'>Mail John</a></body></html>"},
+  "expected": {"rows": 1, "equals": [{"status": "ok", "isShopify": true, "emailCount": 0}]}},
+ {"input": {"html": "<html><head><link href='https://cdn.shopify.com/a.css'></head><body><a href='mailto:john.smith@acmesocks.com'>Mail John</a></body></html>", "includeNamedEmails": true},
+  "expected": {"rows": 1, "equals": [{"status": "ok", "emailCount": 1, "primaryEmail": "john.smith@acmesocks.com"}]}},
+ {"input": {"html": "<html><head><link href='https://cdn.shopify.com/a.css'></head><body><a href='mailto:Info@AcmeSocks.com?subject=Hi'>x</a><p>Write support@acmesocks.com or info@acmesocks.com.</p></body></html>"},
+  "expected": {"rows": 1, "equals": [{"status": "ok", "emailCount": 2, "primaryEmail": "info@acmesocks.com"}]}},
+ {"input": {"html": "<html><head><title>My Blog</title></head><body>Hello world</body></html>"},
+  "expected": {"rows": 1, "equals": [{"status": "not_shopify", "isShopify": false, "emailCount": 0}]}},
+ {"input": {"storeUrls": ["not a url"]},
+  "expected": {"rows": 1, "equals": [{"status": "invalid_input", "isShopify": false}]}},
+ {"input": {"storeUrls": ["http://127.0.0.1/"]},
+  "expected": {"rows": 1, "equals": [{"status": "invalid_input"}], "contains": [{"error": "private"}]}},
+ {"input": {"html": "<html><head><title>Rated Co</title><link href='https://cdn.shopify.com/a.css'><script type='application/ld+json'>{\"@type\":\"Organization\",\"aggregateRating\":{\"ratingValue\":\"4.6\",\"reviewCount\":\"120\"}}</script></head><body></body></html>"},
+  "expected": {"rows": 1, "equals": [{"status": "ok", "storeName": "Rated Co", "ratingValue": 4.6, "reviewCount": 120}]}}
+]
