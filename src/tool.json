@@ -1,0 +1,43 @@
+{
+  "name": "shopify-store-email-extractor",
+  "description": "Paste Shopify store URLs and get each store's public business emails, phone numbers, social links, ratings and currency. Flags non-Shopify sites.",
+  "pricing": {
+    "event": "store",
+    "title": "Store analyzed",
+    "usd": 0.004,
+    "per": "row"
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "storeUrls": {
+        "title": "Store URLs",
+        "type": "array",
+        "description": "Shopify store home page URLs or bare domains, one per entry (for example https://www.allbirds.com or allbirds.com). Maximum 50 per call. Only http and https are accepted."
+      },
+      "includeNamedEmails": {
+        "title": "Include named emails",
+        "type": "boolean",
+        "default": false,
+        "description": "Off (default): only role-based business addresses such as info@, support@, hello@, sales@ are returned. On: any email address published on the page is returned, including addresses that look like a person's name."
+      },
+      "fetchContactPage": {
+        "title": "Also check contact page",
+        "type": "boolean",
+        "default": true,
+        "description": "If the home page shows no email or phone, fetch one contact page (the link containing 'contact' or /pages/contact) once. Respects robots.txt."
+      },
+      "html": {
+        "title": "HTML (advanced, optional)",
+        "type": "string",
+        "description": "Optional. HTML of one store page you already have (max 500,000 characters). It is analysed offline without any network request and returned as an extra row."
+      },
+      "pageUrl": {
+        "title": "Page URL for the HTML (optional)",
+        "type": "string",
+        "description": "Optional http(s) URL the pasted HTML came from. Used as the row's url and to resolve relative links."
+      }
+    },
+    "required": []
+  }
+}

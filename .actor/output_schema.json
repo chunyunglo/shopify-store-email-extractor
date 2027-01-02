@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Shopify Store Email Extractor",
+  "description": "Paste Shopify store URLs and get each store's public business emails, phone numbers, social links, ratings and currency. Flags non-Shopify sites.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

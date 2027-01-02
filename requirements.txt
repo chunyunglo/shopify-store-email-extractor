@@ -1,0 +1,5 @@
+apify>=2.0,<4
+fastmcp>=2.10,<4
+uvicorn>=0.30
+requests==2.33.0
+beautifulsoup4==4.12.3
